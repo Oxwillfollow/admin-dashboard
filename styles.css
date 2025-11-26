@@ -5,12 +5,46 @@
 :root {
     --default-dark-color: rgb(12, 67, 112);
     --strong-dark-color: rgb(7, 34, 92);
-    --default-bright-color: rgb(214, 238, 148);
-    --strong-bright-color: rgb(138, 204, 112);
+    --default-bright-color: rgb(247, 245, 229);
+    --strong-bright-color: rgb(198, 216, 155);
 }
 
 body {
     margin: 0;
     padding: 0;
+    background-color: var(--strong-bright-color);
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    grid-row: 1/3;
+    background-color: var(--default-dark-color);
+    color: var(--default-bright-color)
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+    a {
+        padding-left: 40px;
+        font-size: 24px;
+    }
+}
+
+.li-home {
+    background: url('./images/icons/home.svg') no-repeat;
+    width: 24px;
+    height: 24px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
     background-color: var(--default-bright-color);
+    height: 200px;
 }
