@@ -132,7 +132,7 @@ input#searchbar {
     }
 }
 
-.profile-btn {
+.header-profile-btn {
     cursor: pointer;
     font-weight: bold;
     display: flex;
