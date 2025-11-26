@@ -1,0 +1,16 @@
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+:root {
+    --default-dark-color: rgb(12, 67, 112);
+    --strong-dark-color: rgb(7, 34, 92);
+    --default-bright-color: rgb(214, 238, 148);
+    --strong-bright-color: rgb(138, 204, 112);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--default-bright-color);
+}
