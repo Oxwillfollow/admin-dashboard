@@ -33,7 +33,9 @@ body {
     background-color: var(--default-dark-color);
     color: var(--default-bright-color);
     display: grid;
-    grid-template-rows: 100px;
+    align-items: start;
+    grid-template-rows: 64px;
+    gap: 32px;
     padding: 16px;
 }
 
@@ -59,6 +61,10 @@ h1 {
     list-style: none;
     padding: 0;
     margin: 0;
+}
+
+.sidebar ul.nav-links-secondary {
+    margin-top: 64px;
 }
 
 .sidebar li {
